@@ -1,0 +1,23 @@
+[
+    "attendance",
+    "assignment_avg",
+    "quiz_avg",
+    "internal_marks",
+    "previous_cgpa",
+    "previous_semester_marks",
+    "study_hours",
+    "class_participation",
+    "late_submissions",
+    "backlogs",
+    "subjects_failed",
+    "recent_test_score",
+    "performance_trend",
+    "assessment_average",
+    "performance_change",
+    "attendance_gap",
+    "academic_strength",
+    "submission_consistency",
+    "backlog_burden",
+    "recent_performance_index",
+    "engagement_score"
+]
